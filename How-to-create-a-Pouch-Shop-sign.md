@@ -2,9 +2,9 @@
 **And type the following format**
 
 * [pouch shop]
-* <Pouch ID>
-* <Currency Name>
-* <Price>
+* **<Pouch ID>**
+* <Currency Name>**
+* **<Price>**
 
 **The <> columns are meant to be replaced by your own values, Here's a good example**
 * [pouch shop]
